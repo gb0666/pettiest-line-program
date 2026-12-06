@@ -17,6 +17,14 @@ inside the 140-character cap, and 9 words by Python's split().
 
 Gate validation (RULES.txt) runs BEFORE writing: UTF-8 text, 1-140
 characters, not whitespace-only.
+
+Revision note: the first draft of this file only stated the gate; on
+review, the docstring was expanded so the reasoning behind the line
+is on the record too. The semicolon was chosen over other tiny slips
+(a missing comma, an unsaved file) because a semicolon is the classic
+one-character mistake every programmer has made, and "your entire
+weekend" is the largest thing a program can take without touching
+money or data — the pettiness is the gap between the two.
 """
 import os
 
